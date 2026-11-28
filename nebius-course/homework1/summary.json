@@ -1,0 +1,20 @@
+{
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "gpu": "NVIDIA RTX A500 Laptop GPU",
+  "torch_version": "2.14.1+cu126",
+  "modality": "image",
+  "execution": "local Windows GPU with sequential CPU offload",
+  "prompt": "Watercolor illustration for a wildlife rescue center, a pelican standing beside a female veterinarian in blue scrubs, full body view, gentle humor, simple background",
+  "negative_prompt": "text, letters, watermark, logo",
+  "width": 512,
+  "height": 512,
+  "steps": 20,
+  "guidance_scale": 7.5,
+  "number_of_assets": 10,
+  "startup_seconds_including_imports": 16.167337000137195,
+  "model_load_and_setup_seconds": 10.764805099926889,
+  "median_generation_seconds": 26.61760800005868,
+  "mean_generation_seconds": 28.11639953001868,
+  "peak_torch_allocated_gpu_gib": 1.1729373931884766,
+  "total_elapsed_seconds": 308.5729366000742
+}
