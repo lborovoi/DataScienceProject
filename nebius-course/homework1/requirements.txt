@@ -1,0 +1,8 @@
+torch==2.14.1
+# Install torch from https://download.pytorch.org/whl/cu126
+# Versions below were not recorded during the original run.
+diffusers
+transformers
+accelerate
+safetensors
+pillow
