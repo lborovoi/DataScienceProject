@@ -1,0 +1,139 @@
+{
+  "evidence_source": "Saved outputs extracted from the author's uploaded 04-homework2-judge.ipynb.",
+  "Q1": {
+    "status": "NOT_RUN",
+    "provisional_choice": 3
+  },
+  "Q2": {
+    "status": "NOT_RUN",
+    "provisional_choice": 4
+  },
+  "Q3": {
+    "status": "NOT_RUN",
+    "provisional_choice_usd": 0.03
+  },
+  "Q4": {
+    "status": "RUN_VERIFIED_FROM_NOTEBOOK",
+    "calls": 3,
+    "matches": 2,
+    "false_accepts": 1,
+    "false_rejects": 0,
+    "per_case": {
+      "02-first-image.png": {
+        "reference": "PASS",
+        "counts": {
+          "PASS": 1,
+          "RETRY": 0
+        },
+        "calls": 1,
+        "errors": 0,
+        "matches": 1,
+        "pairwise_agreement": null
+      },
+      "2b_gift_under_stars.webp": {
+        "reference": "RETRY",
+        "counts": {
+          "PASS": 0,
+          "RETRY": 1
+        },
+        "calls": 1,
+        "errors": 0,
+        "matches": 1,
+        "pairwise_agreement": null
+      },
+      "h100_k01_illustration.png": {
+        "reference": "RETRY",
+        "counts": {
+          "PASS": 1,
+          "RETRY": 0
+        },
+        "calls": 1,
+        "errors": 0,
+        "matches": 0,
+        "pairwise_agreement": null
+      }
+    },
+    "passes": 2,
+    "complete_valid": true
+  },
+  "Q5": {
+    "status": "RUN_VERIFIED_FROM_NOTEBOOK",
+    "calls": 15,
+    "matches": 15,
+    "false_accepts": 0,
+    "false_rejects": 0,
+    "per_case": {
+      "02-first-image.png": {
+        "reference": "PASS",
+        "counts": {
+          "PASS": 5,
+          "RETRY": 0
+        },
+        "calls": 5,
+        "errors": 0,
+        "matches": 5,
+        "pairwise_agreement": 1
+      },
+      "2b_gift_under_stars.webp": {
+        "reference": "RETRY",
+        "counts": {
+          "PASS": 0,
+          "RETRY": 5
+        },
+        "calls": 5,
+        "errors": 0,
+        "matches": 5,
+        "pairwise_agreement": 1
+      },
+      "h100_k01_illustration.png": {
+        "reference": "RETRY",
+        "counts": {
+          "PASS": 0,
+          "RETRY": 5
+        },
+        "calls": 5,
+        "errors": 0,
+        "matches": 5,
+        "pairwise_agreement": 1
+      }
+    },
+    "passes": 5,
+    "complete_valid": true
+  },
+  "Q6": {
+    "status": "RUN_VERIFIED_FROM_NOTEBOOK",
+    "reviews": {
+      "2b_gift_under_stars.webp": {
+        "verdict": "RETRY",
+        "problems": [
+          "A child (a person) with a clearly visible face is prominently featured, which directly violates the 'Must not show: people or faces' rule.",
+          "Because the girl dominates the composition, the scene is a portrait of a child rather than the specified still-life setup (telescope on snow under the night sky)."
+        ],
+        "fix": "Regenerate the scene with no characters present: show only the brass telescope standing on the snow-covered ground under a starry night sky, with the small decorated Christmas tree and wrapped presents beside it. Add explicit negative prompts such as \"no people, no faces, no characters, no figures\". The whimsical children's-book watercolor style, snow, stars, and color palette can stay the same — just replace the girl with the telescope resting on the snow (e.g., on a tripod or propped up), so it remains the clear focal point."
+      },
+      "h100_k01_illustration.png": {
+        "verdict": "RETRY",
+        "problems": [
+          "Readable text/letters are present: an artist signature (looks like \"L.S.\" with a number) is visible in the bottom-right corner of the image, which violates the 'no readable text or letters' rule."
+        ],
+        "fix": "Regenerate the image with an explicit instruction to omit any text, letters, watermark, or artist signature (e.g., \"no text, no letters, no signature, no watermark\"). Alternatively, if editing the existing image, erase or crop out the signature in the bottom-right corner. Keep everything else — the telescope on the snow, starry night sky, decorated trees, and presents — unchanged."
+      }
+    },
+    "review_count": 2,
+    "clips": null,
+    "batches": [
+      {
+        "prompts": [
+          "Whimsical children's-book watercolor illustration: a brass telescope standing on a snowy hillside pointing up at a vast starry night sky, a small decorated Christmas tree with glowing baubles beside it, wrapped presents with plain ribbons in the snow, soft moonlight, no people, no text, no letters",
+          "Cozy storybook gouache painting: an old-fashioned telescope resting on fresh deep snow, a small Christmas tree decorated with colorful lights to its side, several wrapped gift boxes with ribbons, a night sky filled with twinkling stars and a bright moon, distant pine trees, no people, no faces, no writing anywhere",
+          "Playful children's picture-book style: a whimsical telescope on a snow-covered clearing aimed at a swirling starry sky, a tiny decorated Christmas tree with a star on top, presents with plain ribbon bows nestled in the snow, fireflies-like sparkles, no people, no readable letters, no logos",
+          "Charming hand-painted storybook scene: a telescope standing upright in soft snow under a deep blue night sky crowded with stars, a small Christmas tree with ornaments glowing warmly, wrapped presents with solid-colored ribbons scattered nearby, gentle snowfall, no people, no text, no tags"
+        ],
+        "images": [
+          "2b_gift_under_stars.webp",
+          "h100_k01_illustration.png"
+        ]
+      }
+    ]
+  }
+}
